@@ -1,0 +1,90 @@
+<Doctype html>
+<html>
+<head>
+<title>Home page</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div class="nav"><Doctype html>
+<html>
+<head>
+<title>Home page</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div class="nav">
+<label id="logo">AB</label>
+<ul class="top-left-nav">
+<li><a href="home.html" style="border-radius: 10px;">Home</a></li>
+<li><a href="post.html"style="border-radius: 10px;">Post</a></li>
+<li><a href="About us.html"id="active" style="border-radius: 10px;">About Us</a></li>
+</ul>
+<ul class="top-right-nav">
+<li><a href="login.html" style="border-radius: 10px;"> Login</a></li>
+<li><a href="Signup.html" style="border-radius: 10px;">Signup</a></li>
+</ul>
+</div>
+<div class="main content" style="min-height: 700px; background-color: rgb(0, 128, 90); border-radius: 10px; opacity: 0.7;"><br><br><br>
+    
+    <div class="container"><div class="About-content">
+<h1><font color="black"><center><font color="BLUE"><u> About us</u></font></center></font></h1>
+<h1 align="center" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    Thanks for visiting our website you can get different knowledge that will
+    help you to conduct different practical that will make you pafect for your
+    final Examination.   also we
+    have the group which combine different students from different schools.
+    We are the student from the Mwenge High School which is found in Singida Municipal.
+     
+  </h1>
+    </div></div>
+</div>
+<div class="footer" >
+    <div class="footer1">
+    <h3>ABOUT US 🎖️🎖️🎖️</h3>
+    <ul>
+        <li>We are available near the bus terminal of Misuna.</li>
+        <li>We are found in Singida region in Mwenge High School.</li>
+        <li>Contact us for more Explanation.</li>
+    </ul>
+</div>
+<div class="footer2" >
+    <h3>CONTACT US ☎️☎️☎️</h3>
+     <ul>
+        <li><font color="green">📞📞📞 +255 628 102 162 </font></li>
+        
+    </ul>
+</div>
+<div class="footer3" >
+    <h3>FEEDBACK 📳📳📳</h3>
+    <form id="login form">
+       <label for="email"><input type="email" id="email1" name="Email" placeholder="Email Address" style="border-radius: 20px;">
+        <br><br></label> 
+       <label for="Content"><textarea name="body" id="content" placeholder="Content" style="border-radius: 20px;"></textarea>
+        <br></label>
+        <button name="submit" type="button" onclick="validateForm()">submit</button>
+    </form>
+    
+</div>
+</div>
+
+<marquee><font color="maroon"><h3> &copy You Are Welcome Again To Visit Our Web Site<h3></font></marquee>
+     <script>
+        function validateForm()
+         {
+        let content= document.getElementById('content').value;
+        let email1= document.getElementById('email1').value;
+        if(email1===""||content===null){
+        alert("❌Fill all details");
+        return false;
+        } 
+        
+        if(content==="") {
+            alert("Fill the content📩");
+            return true;
+        }
+        alert("✅Registration Successful");
+        return true;
+         }
+    </script>
+</body>
+</html>

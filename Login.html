@@ -1,0 +1,88 @@
+<Doctype html>
+<html>
+
+<head>
+<title>Home page</title>
+
+</head>
+<body>
+    <link rel="stylesheet" type="text/css" href="style.css">
+<div class="nav">
+<label id="logo">AB</label>
+<ul class="top-left-nav">
+<li><a href="home.html" style="border-radius: 10px;">Home</a></li>
+<li><a href="post.html" style="border-radius: 10px;">Post</a></li>
+<li><a href="About us.html" style="border-radius: 10px;">About Us</a></li>
+</ul>
+<ul class="top-right-nav">
+<li><a href="login.html" id="active" style="border-radius: 10px;">Login</a></li>
+<li><a href="Signup.html" style="border-radius: 10px;">Signup</a></li>
+</ul>
+</div>
+<div class="main content" style="min-height: 700px; background-color: rgb(0, 162, 255); opacity: 0.7; border-radius: 10px;">
+    
+     <h1> <font color="cyan"><center><u> Login Form</u></center></font></h1>
+     
+     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<div logo-login>
+        <center><img src="simba.jfif" width="200" height="200" style="border-radius: 20px;" >
+        </center></div>
+        <div class="form">
+        <form method="post" id="loginform">
+        &nbsp; &nbsp;<input type="email" id="email1" name="email" placeholder="Enter Email"><br>
+         &nbsp; &nbsp; 
+ 
+ <input type="password" id="password" placeholder="Enter Password" required><br>
+        &nbsp; &nbsp;<button name="login" type="button" onclick="validateForm()">Login</button>
+</form>
+         </div>
+        </div >
+
+<div class="footer" >
+        <div class="footer1">
+        <h3>ABOUT US 🎖️🎖️🎖️</h3>
+        <ul>
+        <li>We are available near the bus terminal of Misuna.</li>
+        <li>We are found in Singida region in Mwenge High School.</li>
+        <li>Contact us for more Explanation.</li>
+    </ul>
+    </div>
+    <div class="footer2" >
+    <h3>CONTACT US ☎️☎️☎️</h3>
+     <ul>
+        <li><font color="copper"> 📞📞📞 +255 628 102 162 </font></li>
+         
+    </ul>
+    </div>
+<div class="footer3" >
+        <h3>FEEDBACK 📳📳📳</h3>
+        <form id="loginform">
+        <label for="email"><input type="email" id="email" name="Email" placeholder="Email Address" style="border-radius: 20px;"><br><br></label> 
+        <label for="Content"><textarea name="body" id="content" placeholder="Content" style="border-radius: 20px;"></textarea><br></label>
+        <button name="submit" type="button" onclick="validateForm()">submit</button>
+    </form>
+    
+</div>
+</div>
+<marquee><font color="maroon"><h3> &copy You Are Welcome Again To Visit Our Web Site<h3></font></marquee>
+    <script>
+        function validateForm(){
+            let email1=document.getElementById('email1').value;
+            let password=document.getElementById('password').value;
+             let content= document.getElementById('content').value;
+            if(email1===""||content===""||password===null){
+            alert("❌Fill all details");
+            return false;  
+            }
+            
+            if (password.length <6) {
+            alert("Password must be at least 6 characters long");
+            return false;
+            }
+            
+        alert("✅Registration Successful");
+        return true;
+        }
+    </script>
+
+</body>
+</html>

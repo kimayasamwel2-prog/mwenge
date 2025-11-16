@@ -1,0 +1,110 @@
+
+<Doctype html>
+<html>
+<head>
+<title>Home page</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+
+<body>
+<div class="nav">
+<label id="logo">AB</label>
+<ul class="top-left-nav">
+<li><a href="home.html" style="border-radius: 10px;">Home</a></li>
+<li><a href="post.html" style="border-radius: 10px;">Post</a></li>
+<li><a href="About us.html" style="border-radius: 10px;">About Us</a></li>
+</ul>
+<ul class="top-right-nav">
+<li><a href="login.html" style="border-radius: 10px;">Login</a></li>
+<li><a href="Signup.html"id="active" style="border-radius: 10px;">Signup</a></li>
+</ul>
+</div>
+<div class="main content" style="min-height: 800px;background-color: rgb(217, 255, 0); border-radius: 10px; opacity: 0.7;">
+   
+    <div class="form">
+        <h1> <font color="red"><center><u>Registration Form</u></center></font></h1>
+        
+        <form id="Registration form" onsubmit="return validateForm" method="post">
+             <label for="Enter Email"><font color="red">Enter Email:</font></label>
+ &nbsp; &nbsp;<input type="email" id="Enter Email" name="email" placeholder="Enter Email"><br>
+   
+  <label for="Full Name"><font color="red">Full Name:</font></label>
+ <input type="text" name="fullname"id="Full Name" placeholder="Full Name"><br>
+  <label for="Date of Birth"><font color="red">Date of Birth:</font></label>
+ <input type="date" name="Date of Birth:" id="Date of Birth:" placeholder="Date of Birth">
+ <label for="Nationality:"><font color="red">Nationality:</font></label>
+ <input type="text" name="Nationality" id="Nationality:" placeholder="Nationality">
+ <select name="Nationality">
+    <option >--Select Country--</option>
+    <option>Tanzania</option>
+    <option>China</option>
+    <option>United Kingdom</option>
+    <option>Egypt</option>
+    <option>USA</option>
+    <option>South Africa</option>
+    <option>Nigeria</option>
+    <option>Uganda</option>
+    <option>Kenya</option>
+    <option>France</option>
+    <option>Italy</option>
+    <option>Russia</option>
+ </select>
+    <label for="Enter password:"><font color="red">Enter password:</font></label>
+    <input type="password" id="password" name="password" placeholder="Enter password"><br>
+    &nbsp; &nbsp;<button name="Signup" type="button"onclick="validateForm()">Signup</button></form>
+</div>
+</div >
+<div class="footer" >
+    <div class="footer1">
+    <h3>ABOUT US 🎖️🎖️🎖️</h3>
+    <ul>
+        <li>We are available near the bus terminal of Misuna.</li>
+        <li>We are found in Singida region in Mwenge High School.</li>
+        <li>Contact us for more Explanation.</li>
+    </ul>
+</div>
+<div class="footer2" >
+    <h3>CONTACT US ☎️☎️☎️</h3>
+     <ul>
+        <li><font color="red">📞📞📞 +255 628 102 162 </font></li>
+        
+    </ul>
+</div>
+<div class="footer3" >
+    <h3>FEEDBACK 📳📳📳</h3>
+    <form id="putin form">
+       <label for="email"><input type="email" id="email1" name="Email" placeholder="Email Address" style="border-radius: 20px;"><br><br></label> 
+       <label for="Content"><textarea name="body" id="content" placeholder="Content" style="border-radius: 20px;"></textarea><br></label>
+        <button name="submit" type="button" onclick="validateForm()">submit</button>
+    </form>
+    
+</div>
+</div>
+
+<marquee><font color="maroon"><h3> &copy You Are Welcome Again To Visit Our Web Site<h3></font></marquee>
+    <script>
+        function validateForm()
+         {
+        let content= document.getElementById('content').value;
+        let email1= document.getElementById('email1').value;
+        let password= document.getElementById('password').value;
+        if(email1===""||password===""||content===null){
+        alert("❌Fill all details");
+        return false;
+        } 
+        
+        if(content==="") {
+            alert("Fill the content📩");
+            return true;
+        }
+         if (password.length <6) {
+            alert("Password must be at least 6 characters long");
+            return false;
+            }
+        alert("✅Registration Successful");
+        return true;
+         }
+    </script>
+</body>
+</html>
